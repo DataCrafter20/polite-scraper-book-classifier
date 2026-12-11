@@ -1,0 +1,50 @@
+﻿[
+  {
+    "id": 1,
+    "title": "Pride and Prejudice",
+    "description": "A novel by Jane Austen about relationships, class and social expectations.",
+    "expected_category": "Fiction"
+  },
+  {
+    "id": 2,
+    "title": "A Brief History of Time",
+    "description": "Stephen Hawking explains the origins and structure of the universe.",
+    "expected_category": "Science"
+  },
+  {
+    "id": 3,
+    "title": "The Diary of a Young Girl",
+    "description": "Anne Frank's personal diary documenting her experiences during the Holocaust.",
+    "expected_category": "Biography"
+  },
+  {
+    "id": 4,
+    "title": "Leaves of Grass",
+    "description": "A collection of poems by Walt Whitman.",
+    "expected_category": "Poetry"
+  },
+  {
+    "id": 5,
+    "title": "Where the Wild Things Are",
+    "description": "A picture book by Maurice Sendak about a young boy's imaginative adventure.",
+    "expected_category": "Children"
+  },
+  {
+    "id": 6,
+    "title": "The Silk Roads",
+    "description": "A historical account of the trade routes that connected East and West.",
+    "expected_category": "History"
+  },
+  {
+    "id": 7,
+    "title": "The Art of Fermentation",
+    "description": "A practical guide to fermentation techniques, food preservation and making fermented foods.",
+    "expected_category": "Non-fiction"
+  },
+  {
+    "id": 8,
+    "title": "Untitled Manuscript",
+    "description": "",
+    "expected_category": "Unsure"
+  }
+]
