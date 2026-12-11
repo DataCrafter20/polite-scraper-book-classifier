@@ -1,5 +1,18 @@
-ps/
+﻿# Python virtual environments
+.venv/
+
+# Python cache files
 __pycache__/
 *.pyc
+
+# Pytest cache
+.pytest_cache/
+
+# Scraper cache
 cache/
+
+# Environment variables and secrets
 .env
+
+# AI quarantine and logs
+logs/

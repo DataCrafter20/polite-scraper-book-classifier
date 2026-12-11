@@ -330,3 +330,48 @@ GitHub: [@DataCrafter20](https://github.com/DataCrafter20)
 ---
 
 *Built as part of the FlyRank AI Backend Engineering internship — BE-05: The Polite Scraper.*
+
+## BE-07: AI Book Classification API
+
+### Overview
+A focused FastAPI service that classifies books using Google Gemini and returns validated JSON. This extends the existing BE-05 Polite Scraper.
+
+### Input
+- title: Required, 1-300 characters.
+- description: Optional, maximum 3000 characters.
+
+### Output
+- category: Fiction, Non-fiction, Science, History, Biography, Poetry, Children, Other, or Unsure.
+- confidence: Number between 0 and 1.
+- reason: Short explanation.
+
+### Technology
+Python 3.11, FastAPI, Pydantic, Google GenAI SDK, and Pytest.
+
+### Configuration
+Copy .env.example to .env and add your own Gemini API key. Never commit .env or expose API keys.
+
+### Run the API
+Install dependencies with: pip install -r requirements.txt
+Start with: uvicorn api.main:app --reload
+
+### Example request
+POST http://127.0.0.1:8000/enrich
+
+JSON body: {"title": "A Brief History of Time", "description": "A book about the universe."}
+
+### Reliability
+The API validates input and model output, allows one repair attempt, quarantines invalid output, records model usage, supports stub mode, and provides a model-disable setting.
+
+### Evaluation
+Evaluation date: 2026-12-11
+Prompt version: book_classifier_v1
+Cases: 8
+Correct classifications: 8
+Actual evaluation score: 100%
+
+Run evaluations using: python evals/run_evals.py
+
+### Tests
+Run tests using: python -m pytest -v
+Latest result: 10 passed.
